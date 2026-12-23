@@ -2,9 +2,9 @@
 
 Đồ án CNTT quản lý vệ sinh công nghiệp Python SQLite: hợp đồng, ca làm, phân công nhân viên, checklist nghiệm thu, vật tư sắp hết, kèm báo cáo Word và slide.
 
-![Sơ đồ Use Case](https://hotrolaptrinh.github.io/img/w00009-v2/preview-so-do-use-case.webp)
+![Sơ đồ Use Case](https://hotrolaptrinh.github.io/img/w009-v2/preview-so-do-use-case.webp)
 
-> Repo giới thiệu đề tài W00009. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
+> Repo giới thiệu đề tài W009. Mã nguồn đầy đủ không công khai tại đây; xem ảnh giao diện, video demo, tài liệu và điều kiện bàn giao tại trang sản phẩm.
 
 ## Đề tài giải quyết gì?
 
@@ -35,6 +35,6 @@ Báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 7 ảnh giao diện và d�
 
 ## Xem demo và chi tiết
 
-[W00009 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w00009-quan-ly-dich-vu-ve-sinh-cong-nghiep/)
+[W009 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w009-quan-ly-dich-vu-ve-sinh-cong-nghiep/)
 
 Từ khóa: code đồ án, đồ án CNTT, source code đồ án, báo cáo đồ án, code đồ án quản lý dịch vụ vệ sinh công nghiệp python sqlite.
