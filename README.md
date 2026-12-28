@@ -38,3 +38,7 @@ Báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 7 ảnh giao diện và d�
 [W009 trên Hỗ Trợ Lập Trình](https://hotrolaptrinh.github.io/products/w009-quan-ly-dich-vu-ve-sinh-cong-nghiep/)
 
 Từ khóa: code đồ án, đồ án CNTT, source code đồ án, báo cáo đồ án, code đồ án quản lý dịch vụ vệ sinh công nghiệp python sqlite.
+
+## Code mẫu minh họa
+
+Thư mục [`examples/`](examples/) chứa code mẫu Python minh họa cấu trúc một đồ án quản lý: model/entity, controller, service/repository, route và đăng nhập ở mức khung. Đây là code mẫu để tham khảo cách tổ chức thư mục và đặt tên, không phải source đầy đủ của sản phẩm. Bản đầy đủ kèm báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt xem ở bảng sản phẩm phía trên hoặc tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/).
